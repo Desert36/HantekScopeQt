@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>ATS Waveforms - Import, View &amp; Export ATS Scope Captures</title>
+
+<meta name="description" content="How to import ATS waveforms, view and measure them, and export ATS scope captures to CSV. HantekScopeQt opens ATS waveforms alongside PicoScope, Autel and HScope files on Windows, Linux and Android.">
+
+<meta name="keywords" content="ats waveforms, ats waveform, ats waveform viewer, import ats waveform, export ats waveform, ats scope, ats scope software, ats capture, waveform converter, ats to csv, ats alternative, vehicle diagnostics">
+
+<link rel="canonical" href="https://desert36.github.io/HantekScopeQt/ats-waveforms.html">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type":"Question","name":"What are ATS waveforms?","acceptedAnswer":{"@type":"Answer","text":"ATS waveforms are oscilloscope captures recorded by ATS scope software. They contain the channel samples and settings for a measurement, usually in a proprietary container."}},
+    {"@type":"Question","name":"How do I open an ATS waveform?","acceptedAnswer":{"@type":"Answer","text":"Use software that imports ATS waveforms, such as HantekScopeQt. Choose Import Waveform, select the file and the channels load for analysis."}},
+    {"@type":"Question","name":"Can I convert ATS waveforms to CSV?","acceptedAnswer":{"@type":"Answer","text":"Yes. Open the ATS waveform in HantekScopeQt and export to CSV, TSV or MAT."}},
+    {"@type":"Question","name":"Can ATS waveforms be used for vehicle diagnostics?","acceptedAnswer":{"@type":"Answer","text":"Yes. Once imported, an ATS capture behaves like a live scope trace, so crank and cam correlation, misfire analysis and protocol decoding all work on it."}}
+  ]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"@type":"ListItem","position":1,"name":"Home","item":"https://desert36.github.io/HantekScopeQt/"},
+    {"@type":"ListItem","position":2,"name":"Guides","item":"https://desert36.github.io/HantekScopeQt/guides.html"},
+    {"@type":"ListItem","position":3,"name":"ATS Waveforms","item":"https://desert36.github.io/HantekScopeQt/ats-waveforms.html"}
+  ]
+}
+</script>
+
+<style>
+body{font-family:Segoe UI,Arial,sans-serif;margin:0;background:#111827;color:#ffffff;}
+header{background:#0f172a;padding:50px 20px;text-align:center;}
+h1{font-size:2.4em;margin:0;}
+.subtitle{color:#cbd5e1;margin-top:10px;font-size:1.15em;}
+.brands{color:#94a3b8;font-size:0.92em;margin-top:14px;letter-spacing:0.01em;}
+.btn{display:inline-block;background:#2563eb;color:white;text-decoration:none;padding:15px 30px;border-radius:8px;margin:10px;font-weight:bold;}
+.btn:hover{background:#1d4ed8;}
+section{max-width:1000px;margin:auto;padding:40px 20px;}
+.card{background:#1f2937;padding:25px;border-radius:12px;margin-bottom:20px;}
+table{width:100%;border-collapse:collapse;margin:15px 0;}
+th,td{border:1px solid #374151;padding:10px;text-align:left;}
+th{background:#111827;}
+ul,ol{line-height:1.8em;}
+footer{text-align:center;padding:25px;color:#9ca3af;}
+a{color:#60a5fa;}a:hover{color:#93c5fd;}
+</style>
+</head>
+<body>
+
+<header>
+<h1>ATS Waveforms</h1>
+<p class="subtitle">Import, view, measure and export ATS scope captures</p>
+<p class="brands">ATS waveforms &bull; PicoScope &bull; Hantek &bull; Autel &bull; HScope &bull; Windows &bull; Linux &bull; Android</p>
+<a class="btn" href="https://mega.nz/folder/tygggJRR#1msSwtngPFoVY7otVh7SUQ" target="_blank">Download Now</a>
+<a class="btn" href="waveform-import-export.html">All Waveform Guides</a>
+</header>
+
+<section>
+
+<div class="card">
+<h2>What are ATS waveforms?</h2>
+<p><strong>ATS waveforms</strong> are oscilloscope captures saved by ATS scope software. A single file usually contains several channels of samples plus the timebase, trigger position and vertical scaling that were active at the moment of recording.</p>
+<p>For an automotive technician that means one ATS waveform can hold an entire engine event: a crank signal, a cam signal, an injector current ramp and a secondary ignition trace, all time-aligned. That is exactly why the format matters — a capture is the evidence, and the evidence should outlive the tool that recorded it.</p>
+</div>
+
+<div class="card">
+<h2>The problem with ATS waveform files</h2>
+<p>The container is proprietary. Outside the original application the file looks like an unknown blob, even though the measurement inside it is perfectly valid.</p>
+<ul>
+<li>You inherit a workshop laptop with years of ATS captures and no way to read them.</li>
+<li>A customer sends an ATS waveform and asks what is wrong with the vehicle.</li>
+<li>You move to a different scope brand and lose access to your own archive.</li>
+</ul>
+<p>The fix is not to convert everything by hand. It is to use one application that speaks several waveform languages at once.</p>
+</div>
+
+<div class="card">
+<h2>Import ATS waveforms</h2>
+<p>HantekScopeQt imports ATS waveforms directly, without a separate conversion tool:</p>
+<ol>
+<li>Launch HantekScopeQt on Windows, Linux or Android.</li>
+<li>Choose <strong>Import Waveform</strong>.</li>
+<li>Select the ATS capture.</li>
+<li>All recorded channels appear with their original scaling.</li>
+</ol>
+<p>The same menu also opens PicoScope <code>.psdata</code>, Autel <code>.msdata</code> and <code>.json</code>, HScope <code>.zip</code>, AutoScope <code>.mwf</code>, CSV, TSV, MAT and native <code>.hantek</code> files.</p>
+</div>
+
+<div class="card">
+<h2>View and measure an ATS capture</h2>
+<p>Once imported, an ATS waveform is treated exactly like a live trace. You get the normal analysis toolset:</p>
+<ul>
+<li>Zoom and pan across the whole capture</li>
+<li>Time and voltage cursors with automatic delta readouts</li>
+<li>Frequency, duty cycle, pulse width and rise-time measurements</li>
+<li>Reference waveform overlay for known-good comparison</li>
+<li>Crank &amp; cam correlation on timing captures</li>
+<li>CAN, CAN FD, LIN, J1939 and SENT decoding on network captures</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>Export ATS waveforms</h2>
+<p>An archive you cannot read is not an archive. Exporting turns an ATS capture into a format that will still open in ten years:</p>
+<table>
+<tr><th>Export format</th><th>Best for</th></tr>
+<tr><td>CSV</td><td>Excel, reporting, long-term archiving</td></tr>
+<tr><td>TSV</td><td>Tab-separated analysis scripts</td></tr>
+<tr><td>MAT</td><td>MATLAB and engineering analysis</td></tr>
+<tr><td>Native</td><td>Re-opening in HantekScopeQt</td></tr>
+</table>
+<p>Export is non-destructive: the original ATS waveform on disk is never modified.</p>
+</div>
+
+<div class="card">
+<h2>ATS waveforms in vehicle diagnostics</h2>
+<p>Because the imported capture contains real sensor data, it can be diagnosed rather than just looked at. Typical uses:</p>
+<ul>
+<li>Check crank and cam synchronisation from an old timing capture</li>
+<li>Compare injector current ramps between cylinders</li>
+<li>Count compression pulses on a relative compression test</li>
+<li>Check CAN bus activity during an intermittent fault</li>
+<li>Attach a CSV export to a customer report</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>Frequently Asked Questions</h2>
+<h3>What are ATS waveforms?</h3>
+<p>ATS waveforms are oscilloscope captures recorded by ATS scope software. They contain the channel samples and settings for a measurement, usually in a proprietary container.</p>
+<h3>How do I open an ATS waveform?</h3>
+<p>Use software that imports ATS waveforms, such as HantekScopeQt. Choose Import Waveform, select the file and the channels load for analysis.</p>
+<h3>Can I convert ATS waveforms to CSV?</h3>
+<p>Yes. Open the ATS waveform in HantekScopeQt and export to CSV, TSV or MAT.</p>
+<h3>Can ATS waveforms be used for vehicle diagnostics?</h3>
+<p>Yes. Once imported, an ATS capture behaves like a live scope trace, so crank and cam correlation, misfire analysis and protocol decoding all work on it.</p>
+</div>
+
+<div class="card">
+<h2>Related Pages</h2>
+<ul>
+<li><a href="waveform-import-export.html">Import &amp; Export Waveforms — All Formats</a></li>
+<li><a href="open-psdata-file.html">Open a .psdata File Without PicoScope</a></li>
+<li><a href="hscope-alternative.html">HScope Alternative for Android &amp; Windows</a></li>
+<li><a href="automotive-diagnostics.html">Automotive Diagnostics</a></li>
+<li><a href="crank-cam-correlation.html">Crank &amp; Cam Correlation Analysis</a></li>
+</ul>
+</div>
+
+</section>
+
+<footer>
+<nav style="margin-bottom:18px;line-height:2em;font-size:0.95em;">
+<a href="index.html">Oscilloscope Software</a> &bull;
+<a href="hantek-software.html">Hantek Software</a> &bull;
+<a href="picoscope-alternative.html">Picoscope Alternative</a> &bull;
+<a href="waveform-import-export.html">Import &amp; Export Waveforms</a> &bull;
+<a href="automotive-diagnostics.html">Automotive Diagnostics</a> &bull;
+<a href="crank-cam-correlation.html">Crank &amp; Cam Correlation</a> &bull;
+<a href="oscilloscope-software-android.html">Scope Software for Android</a>
+</nav>
+© 2026 HantekScopeQt &bull; ATS Waveforms &bull; Import, View &amp; Export
+</footer>
+
+</body>
+</html>

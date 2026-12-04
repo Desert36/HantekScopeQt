@@ -6,9 +6,9 @@
 
 <title>Import &amp; Export Waveforms - PicoScope, Autel, HScope, ATS Converter | HantekScopeQt</title>
 
-<meta name="description" content="Import waveform and export waveform files with HantekScopeQt. Convert PicoScope .psdata, Autel .msdata and .json, HScope .zip, ATS and AutoScope .mwf to CSV, TSV and MAT. Auto waveforms, multi-channel analysis on Windows, Linux and Android.">
+<meta name="description" content="Import waveform and export waveform files with HantekScopeQt. Convert PicoScope .psdata, Autel .msdata and .json, HScope .zip, ATS waveforms and AutoScope .mwf to CSV, TSV and MAT. Auto waveforms, vehicle diagnostics, multi-channel analysis on Windows, Linux and Android.">
 
-<meta name="keywords" content="import waveform, export waveform, import waveforms, export waveforms, auto waveforms, convert psdata to csv, psdata viewer, msdata viewer, hscope zip, ats waveform import, ats waveform export, waveform converter, automotive oscilloscope software">
+<meta name="keywords" content="import waveform, export waveform, import waveforms, export waveforms, import ats waveform, export ats waveform, ats waveforms, hscope waveform, hscope zip, convert psdata to csv, psdata viewer, msdata viewer, ats waveform import, ats waveform export, waveform converter, vehicle waveform, automotive oscilloscope software">
 
 <link rel="canonical" href="https://desert36.github.io/HantekScopeQt/waveform-import-export.html">
 
@@ -17,9 +17,10 @@
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-    {"@type":"Question","name":"How do I import waveforms into HantekScopeQt?","acceptedAnswer":{"@type":"Answer","text":"Choose Import Waveform and select your file. HantekScopeQt supports PicoScope .psdata, Autel .msdata and .json, HScope .zip, ATS, AutoScope .mwf, CSV, TSV and MAT."}},
+    {"@type":"Question","name":"How do I import waveforms into HantekScopeQt?","acceptedAnswer":{"@type":"Answer","text":"Choose Import Waveform and select your file. HantekScopeQt supports PicoScope .psdata, Autel .msdata and .json, HScope .zip, ATS waveforms, AutoScope .mwf, CSV, TSV and MAT."}},
     {"@type":"Question","name":"Can I export waveforms to CSV?","acceptedAnswer":{"@type":"Answer","text":"Yes. HantekScopeQt exports waveform data to CSV, TSV and MAT for analysis in Excel, MATLAB and other tools."}},
-    {"@type":"Question","name":"What are auto waveforms?","acceptedAnswer":{"@type":"Answer","text":"Auto waveforms automatically load and display multi-channel captures from imported files, so all channels appear instantly without manual setup."}}
+    {"@type":"Question","name":"What are auto waveforms?","acceptedAnswer":{"@type":"Answer","text":"Auto waveforms automatically load and display multi-channel captures from imported files, so all channels appear instantly without manual setup."}},
+    {"@type":"Question","name":"Can I open ATS waveforms and HScope files?","acceptedAnswer":{"@type":"Answer","text":"Yes. ATS waveforms and HScope .zip captures import directly, just like PicoScope .psdata and Autel .msdata files. Everything can then be exported to CSV, TSV or MAT."}}
   ]
 }
 </script>
@@ -34,6 +35,7 @@ h1{font-size:2.4em;margin:0;}
 section{max-width:1000px;margin:auto;padding:40px 20px;}
 .card{background:#1f2937;padding:25px;border-radius:12px;margin-bottom:20px;}
 ul,ol{line-height:1.8em;}
+.brands{color:#94a3b8;font-size:0.92em;margin-top:14px;letter-spacing:0.01em;}
 footer{text-align:center;padding:25px;color:#9ca3af;}
 a{color:#60a5fa;}a:hover{color:#93c5fd;}
 </style>
@@ -42,7 +44,8 @@ a{color:#60a5fa;}a:hover{color:#93c5fd;}
 
 <header>
 <h1>Import &amp; Export Waveforms</h1>
-<p class="subtitle">PicoScope, Autel, HScope, ATS &amp; CSV Converter - HantekScopeQt</p>
+<p class="subtitle">PicoScope, Autel, HScope, ATS Waveforms &amp; CSV Converter - HantekScopeQt</p>
+<p class="brands">Hantek &bull; PicoScope &bull; Autel MaxiScope &bull; HScope &bull; ATS waveforms &bull; CSV &bull; TSV &bull; MAT &bull; Windows &bull; Linux &bull; Android</p>
 <a class="btn" href="https://mega.nz/folder/tygggJRR#1msSwtngPFoVY7otVh7SUQ" target="_blank">Download Now</a>
 <a class="btn" href="index.html">Back to Home</a>
 </header>
@@ -60,7 +63,7 @@ a{color:#60a5fa;}a:hover{color:#93c5fd;}
 <li>.psdata (PicoScope)</li>
 <li>.msdata / .json (Autel)</li>
 <li>.zip (HScope)</li>
-<li>ATS-style waveform captures</li>
+<li>ATS waveforms</li>
 <li>.mwf (AutoScope)</li>
 <li>.csv / .tsv / .mat</li>
 <li>.hantek (native)</li>
@@ -75,6 +78,45 @@ a{color:#60a5fa;}a:hover{color:#93c5fd;}
 <li>MAT (for MATLAB)</li>
 <li>Native HantekScopeQt format</li>
 </ul>
+</div>
+
+<div class="card">
+<h2>ATS Waveforms &amp; HScope Files</h2>
+<p><strong>ATS waveforms</strong> and <strong>HScope</strong> captures are the two formats people most often get stuck with, because each is tied to its own app. HantekScopeQt opens both directly:</p>
+<ul>
+<li><strong>ATS waveforms</strong> — import ATS scope captures, analyse them with the same cursors and measurements, then export to CSV or MAT</li>
+<li><strong>HScope</strong> — open HScope .zip captures recorded on Android, including all channels in the archive</li>
+</ul>
+<p>No conversion tool, no re-recording, no need to keep the original software installed.</p>
+</div>
+
+<div class="card">
+<h2>Vehicle Waveforms You Can Import</h2>
+<p>Imported files are ordinary scope captures, so every automotive measurement works on them. Typical vehicle waveforms people import and analyse:</p>
+<ul>
+<li>Crankshaft (CKP) and camshaft (CMP) signals</li>
+<li>Injector current and voltage waveforms</li>
+<li>Primary and secondary ignition waveforms</li>
+<li>ABS and wheel speed sensor signals</li>
+<li>CAN bus, CAN FD and LIN bus traffic</li>
+<li>Throttle position, MAF and MAP sensor signals</li>
+<li>Relative compression captures from a current clamp</li>
+</ul>
+<p>Because the same file opens on Windows, Linux and Android, a capture taken in the workshop can be reviewed on a tablet during a road test.</p>
+</div>
+
+<div class="card">
+<h2>Oscilloscope Waveform Diagnostics</h2>
+<p>Importing a waveform is only useful if you can diagnose from it. HantekScopeQt treats every imported file as a live oscilloscope capture, so the full analysis toolset is available.</p>
+
+<h3>Crank &amp; cam diagnostics</h3>
+<p>Run automatic tooth counting, missing tooth detection and cam phase measurement on imported crank and cam waveforms — the same crank &amp; cam correlation used on live captures.</p>
+
+<h3>CAN bus &amp; network diagnostics</h3>
+<p>Decode CAN, CAN FD, J1939, LIN and SENT traffic inside an imported vehicle waveform instead of re-recording the bus.</p>
+
+<h3>Android, Windows &amp; Linux</h3>
+<p>The same file opens on an Android tablet in the workshop and on a Windows or Linux machine at the desk, with no conversion step.</p>
 </div>
 
 <div class="card">
@@ -100,6 +142,8 @@ a{color:#60a5fa;}a:hover{color:#93c5fd;}
 <p>Yes. HantekScopeQt exports waveform data to CSV, TSV and MAT for analysis in Excel, MATLAB and other tools.</p>
 <h3>What are auto waveforms?</h3>
 <p>Auto waveforms automatically load and display multi-channel captures from imported files, so all channels appear instantly without manual setup.</p>
+<h3>Can I open ATS waveforms and HScope files?</h3>
+<p>Yes. ATS waveforms and HScope .zip captures import directly, just like PicoScope .psdata and Autel .msdata files. Everything can then be exported to CSV, TSV or MAT.</p>
 </div>
 
 <div class="card">
@@ -114,7 +158,16 @@ a{color:#60a5fa;}a:hover{color:#93c5fd;}
 
 </section>
 
-<footer>© 2026 HantekScopeQt &bull; Import &amp; Export Waveforms</footer>
+<footer>© 2026 HantekScopeQt &bull; Import &amp; Export Waveforms &bull; PicoScope, Autel, HScope &amp; ATS<nav style="margin-bottom:18px;line-height:2em;font-size:0.95em;">
+<a href="index.html">Oscilloscope Software</a> &bull;
+<a href="hantek-software.html">Hantek Software</a> &bull;
+<a href="picoscope-alternative.html">Picoscope Alternative</a> &bull;
+<a href="waveform-import-export.html">Import &amp; Export Waveforms</a> &bull;
+<a href="automotive-diagnostics.html">Automotive Diagnostics</a> &bull;
+<a href="crank-cam-correlation.html">Crank &amp; Cam Correlation</a> &bull;
+<a href="oscilloscope-software-android.html">Scope Software for Android</a>
+</nav>
+</footer>
 
 </body>
 </html>

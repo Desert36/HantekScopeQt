@@ -4,7 +4,7 @@
 
 HantekScopeQt is a very affordable, high-performance Picoscope alternative and automotive oscilloscope software, with performance comparable to Pico and Autel at a fraction of the cost. Acquire, analyze, compare, convert and share automotive oscilloscope waveforms across multiple hardware ecosystems including Hantek, PicoScope, AutoScope, Autel MaxiScope and HScope.
 
-If you are looking for the **best scope software** or need to **import waveforms** from other diagnostic tools, HantekScopeQt gives you a complete oscilloscope and engine analysis environment at no cost.
+If you are looking for the **best scope software** or need to **import waveforms** from other diagnostic tools, HantekScopeQt gives you a complete oscilloscope and engine analysis environment.
 
 ---
 
@@ -76,7 +76,7 @@ If you are looking for the **best scope software** or need to **import waveforms
 
 ## Supported Hardware
 
-**Hantek:** 1008, 6022, 6052, 6082, 6102, 6212, 2090, 2150, 2250, 5200, 5200A, 6021 series  
+**Hantek:** 1008, 6022, 6052, 6074, 6082, 6102, 6212, 2090, 2150, 2250, 5200, 5200A series  
 **PicoScope:** 2000, 3000, 4000, 5000 series  
 **Autel:** MP408, MP608  
 **AutoScope:** USB AutoScope (Experimental)  

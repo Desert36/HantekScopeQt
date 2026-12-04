@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>How to Open a .psdata File Without PicoScope | HantekScopeQt</title>
+
+<meta name="description" content="Step-by-step guide to open .psdata PicoScope waveform files without PicoScope installed. View channels, take measurements and convert .psdata to CSV with HantekScopeQt on Windows, Linux or Android.">
+
+<meta name="keywords" content="open psdata file, how to open psdata file, psdata viewer, psdata file viewer, open psdata without picoscope, convert psdata to csv, psdata converter, picoscope file viewer, ats waveforms, hscope, waveform import">
+
+<link rel="canonical" href="https://desert36.github.io/HantekScopeQt/open-psdata-file.html">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type":"Question","name":"How do I open a .psdata file without PicoScope?","acceptedAnswer":{"@type":"Answer","text":"Install an application that imports PicoScope files, such as HantekScopeQt. Choose Import Waveform, select the .psdata file and all channels load with the original timebase."}},
+    {"@type":"Question","name":"Can I convert .psdata to CSV?","acceptedAnswer":{"@type":"Answer","text":"Yes. Open the .psdata file in HantekScopeQt and export it to CSV, TSV or MAT for Excel, MATLAB or reporting."}},
+    {"@type":"Question","name":"Is .psdata the same as .psdata2?","acceptedAnswer":{"@type":"Answer","text":"No. PicoScope uses several container variations over the years. HantekScopeQt imports the .psdata family used by PicoScope 6 and PicoScope 7 captures."}},
+    {"@type":"Question","name":"Does opening a .psdata file require PicoScope hardware?","acceptedAnswer":{"@type":"Answer","text":"No. Importing a capture is a software operation. You can open, measure and export a .psdata file on a machine with no oscilloscope connected."}}
+  ]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"@type":"ListItem","position":1,"name":"Home","item":"https://desert36.github.io/HantekScopeQt/"},
+    {"@type":"ListItem","position":2,"name":"Guides","item":"https://desert36.github.io/HantekScopeQt/guides.html"},
+    {"@type":"ListItem","position":3,"name":"Open .psdata File","item":"https://desert36.github.io/HantekScopeQt/open-psdata-file.html"}
+  ]
+}
+</script>
+
+<style>
+body{font-family:Segoe UI,Arial,sans-serif;margin:0;background:#111827;color:#ffffff;}
+header{background:#0f172a;padding:50px 20px;text-align:center;}
+h1{font-size:2.4em;margin:0;}
+.subtitle{color:#cbd5e1;margin-top:10px;font-size:1.15em;}
+.brands{color:#94a3b8;font-size:0.92em;margin-top:14px;letter-spacing:0.01em;}
+.btn{display:inline-block;background:#2563eb;color:white;text-decoration:none;padding:15px 30px;border-radius:8px;margin:10px;font-weight:bold;}
+.btn:hover{background:#1d4ed8;}
+section{max-width:1000px;margin:auto;padding:40px 20px;}
+.card{background:#1f2937;padding:25px;border-radius:12px;margin-bottom:20px;}
+table{width:100%;border-collapse:collapse;margin:15px 0;}
+th,td{border:1px solid #374151;padding:10px;text-align:left;}
+th{background:#111827;}
+ul,ol{line-height:1.8em;}
+code{background:#111827;padding:2px 6px;border-radius:4px;}
+footer{text-align:center;padding:25px;color:#9ca3af;}
+a{color:#60a5fa;}a:hover{color:#93c5fd;}
+</style>
+</head>
+<body>
+
+<header>
+<h1>How to Open a .psdata File Without PicoScope</h1>
+<p class="subtitle">View, measure and convert PicoScope .psdata captures</p>
+<p class="brands">PicoScope &bull; Hantek &bull; Autel &bull; HScope &bull; ATS waveforms &bull; Windows &bull; Linux &bull; Android</p>
+<a class="btn" href="https://mega.nz/folder/tygggJRR#1msSwtngPFoVY7otVh7SUQ" target="_blank">Download Now</a>
+<a class="btn" href="waveform-import-export.html">All Waveform Guides</a>
+</header>
+
+<section>
+
+<div class="card">
+<h2>What a .psdata file actually is</h2>
+<p>A <code>.psdata</code> file is the native capture format written by PicoScope software. It is not a video or an image — it is a container holding the raw channel samples, the timebase, the vertical ranges, the trigger settings and any notes or rulers that were active when the capture was saved.</p>
+<p>That is why the file is so useful and so annoying at the same time: everything needed to re-analyse the measurement is inside it, but only software that understands the container can read it.</p>
+</div>
+
+<div class="card">
+<h2>Why .psdata files usually won't open anywhere else</h2>
+<p>Most oscilloscope brands store captures in their own proprietary container. PicoScope is no exception. The practical result is file lock-in:</p>
+<ul>
+<li>A colleague emails you a <code>.psdata</code> capture and you don't own PicoScope.</li>
+<li>You change scope brand and your archive becomes unreadable.</li>
+<li>You want the data in Excel or MATLAB and there is no export path.</li>
+</ul>
+<p>None of that is a fault in the file. It is simply a format that expects a specific application.</p>
+</div>
+
+<div class="card">
+<h2>Three ways to open a .psdata file</h2>
+<ol>
+<li><strong>Ask the sender to export to CSV.</strong> Works, but it depends on the other person having PicoScope installed and being willing to re-save the file.</li>
+<li><strong>Install PicoScope software.</strong> Reliable, but ties you to one vendor, one operating system family and one licence model.</li>
+<li><strong>Use software that imports PicoScope files.</strong> The most flexible option: you open the original <code>.psdata</code> untouched, measure it, and export if you need to.</li>
+</ol>
+<p>HantekScopeQt takes the third route. It imports PicoScope <code>.psdata</code> files alongside Autel <code>.msdata</code>, HScope <code>.zip</code>, ATS waveforms and CSV, so old captures stay usable no matter which scope you own today.</p>
+</div>
+
+<div class="card">
+<h2>Step by step: open a .psdata file in HantekScopeQt</h2>
+<ol>
+<li>Download and launch HantekScopeQt on Windows, Linux or Android.</li>
+<li>Choose <strong>Import Waveform</strong> from the menu.</li>
+<li>Select your <code>.psdata</code> file in the file dialog.</li>
+<li>The channels load automatically with the saved timebase and vertical settings.</li>
+<li>Zoom, place cursors, measure and compare against a reference capture.</li>
+<li>If you need the raw numbers, export to CSV, TSV or MAT.</li>
+</ol>
+<p>No oscilloscope needs to be connected. Importing is a pure software operation, which means you can review a capture on a laptop or tablet anywhere.</p>
+</div>
+
+<div class="card">
+<h2>What you can do once the file is open</h2>
+<ul>
+<li>Display every channel that was recorded, in the original colours and order</li>
+<li>Measure amplitude, frequency, duty cycle, rise time and phase</li>
+<li>Run crank &amp; cam correlation on engine timing captures</li>
+<li>Decode CAN, CAN FD, LIN, J1939 and SENT traffic inside the file</li>
+<li>Compare the capture against a known-good reference waveform</li>
+<li>Export to CSV, TSV or MAT for Excel, MATLAB or a customer report</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>Convert .psdata to CSV</h2>
+<p>The export step is deliberately simple, because the point of reading a locked format is to get your data back out:</p>
+<ol>
+<li>Open the <code>.psdata</code> capture.</li>
+<li>Choose <strong>Export Waveform</strong>.</li>
+<li>Pick CSV, TSV or MAT.</li>
+<li>Save and open the result in Excel, LibreOffice or MATLAB.</li>
+</ol>
+<p>CSV is the safest long-term archive format: it is plain text, readable by anything, and will still open in twenty years.</p>
+</div>
+
+<div class="card">
+<h2>Frequently Asked Questions</h2>
+<h3>How do I open a .psdata file without PicoScope?</h3>
+<p>Install an application that imports PicoScope files, such as HantekScopeQt. Choose Import Waveform, select the .psdata file and all channels load with the original timebase.</p>
+<h3>Can I convert .psdata to CSV?</h3>
+<p>Yes. Open the .psdata file in HantekScopeQt and export it to CSV, TSV or MAT for Excel, MATLAB or reporting.</p>
+<h3>Does opening a .psdata file require PicoScope hardware?</h3>
+<p>No. Importing a capture is a software operation. You can open, measure and export a .psdata file on a machine with no oscilloscope connected.</p>
+<h3>What other waveform formats can I open?</h3>
+<p>Autel .msdata and .json, HScope .zip, ATS waveforms, AutoScope .mwf, CSV, TSV, MAT and native .hantek files.</p>
+</div>
+
+<div class="card">
+<h2>Related Pages</h2>
+<ul>
+<li><a href="waveform-import-export.html">Import &amp; Export Waveforms — All Formats</a></li>
+<li><a href="ats-waveforms.html">ATS Waveforms — Import, View &amp; Export</a></li>
+<li><a href="hscope-alternative.html">HScope Alternative for Android &amp; Windows</a></li>
+<li><a href="picoscope-alternative.html">Picoscope Alternative Software</a></li>
+<li><a href="automotive-diagnostics.html">Automotive Diagnostics with Imported Waveforms</a></li>
+</ul>
+</div>
+
+</section>
+
+<footer>
+<nav style="margin-bottom:18px;line-height:2em;font-size:0.95em;">
+<a href="index.html">Oscilloscope Software</a> &bull;
+<a href="hantek-software.html">Hantek Software</a> &bull;
+<a href="picoscope-alternative.html">Picoscope Alternative</a> &bull;
+<a href="waveform-import-export.html">Import &amp; Export Waveforms</a> &bull;
+<a href="automotive-diagnostics.html">Automotive Diagnostics</a> &bull;
+<a href="crank-cam-correlation.html">Crank &amp; Cam Correlation</a> &bull;
+<a href="oscilloscope-software-android.html">Scope Software for Android</a>
+</nav>
+© 2026 HantekScopeQt &bull; Open .psdata Files &bull; PicoScope Waveform Viewer
+</footer>
+
+</body>
+</html>

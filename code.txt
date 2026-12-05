@@ -1,4 +1,4 @@
-win64 | HantekScopeQt-1.6.27.3-installer.exe | 65882732 | e391892ab0d5e0863407730dc8aa4280c9706e0a9412def3b8dadb010429109a | https://mega.nz/folder/UzAEjBZK#-AKOnb2aQU-tbdzLjCBhBw
+win64 | 1.6.27.3 | HantekScopeQt-1.6.27.3-installer.exe | 65882732 | e391892ab0d5e0863407730dc8aa4280c9706e0a9412def3b8dadb010429109a | https://mega.nz/folder/UzAEjBZK#-AKOnb2aQU-tbdzLjCBhBw
 linux | <file name> | <bytes> | <sha256> | https://mega.nz/folder/9nJzhKKT#ou6xYXwWYq6L9At9AQUGIw
 and32 | <file name> | <bytes> | <sha256> | https://mega.nz/folder/NnQjiLAS#1qxjdgKR3eBtM4SEgV789Q
 and64 | <file name> | <bytes> | <sha256> | https://mega.nz/folder/NnQjiLAS#1qxjdgKR3eBtM4SEgV789Q

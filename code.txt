@@ -1,4 +1,22 @@
-win64 | 1.6.27.3 | HantekScopeQt-1.6.27.3-installer.exe | 65882732 | e391892ab0d5e0863407730dc8aa4280c9706e0a9412def3b8dadb010429109a | https://mega.nz/folder/UzAEjBZK#-AKOnb2aQU-tbdzLjCBhBw
+# HantekScopeQt update manifest - the contents of code.txt in the
+# Desert36/HantekScopeQt repo (https://desert36.github.io/HantekScopeQt/code.txt).
+#
+# Six fields per row:  os | version | file name | bytes | sha256 | MEGA folder link
+# The app asks with its own os tag (win64 / linux / and32 / and64) and keeps the
+# highest version published under that tag. A row with any other field count, a
+# non-numeric version, or a zero/non-numeric size is dropped and the reason shows
+# in the tooltip of the Settings label.
+#
+# Generate every row from the artifact itself - never hand-type the size or hash:
+#   powershell -ExecutionPolicy Bypass -File buildlogs\update_manifest.ps1 -Files "<artifact>"
+#
+# The win64 row is the released 1.6.27.3 setup, cut 2026-12-06: its name, size
+# and hash are measured from that file, so there is nothing left to correct when
+# it is uploaded. The Linux folder holds both packages of the same build (.deb
+# and .rpm) and one row points at that folder, so the user takes the format his
+# distro wants; Linux stays at 1.6.27.2 because no later Linux package exists.
+win64 | 1.6.27.3 | HantekScopeQt-Setup-1.6.27.3.exe | 66771122 | 392949aa9cf1dd290c3ffbfc43e092f233b809e9f6ac7eb56f24aa2b722552a6 | https://mega.nz/folder/UzAEjBZK#-AKOnb2aQU-tbdzLjCBhBw
 linux | 1.6.27.2 | hantek-scope-qt_1.6.27.2_amd64.deb | 20605278 | 3bdf46f0d07b8a51ad5a752d56df5426b824be7d50d101601a3971f700efefcd | https://mega.nz/folder/9nJzhKKT#ou6xYXwWYq6L9At9AQUGIw
 and32 | 1.6.27.2 | HTKScopeQT-1.6.27.2-vc100-32bit-release.apk | 35265522 | 9fb48e6969abf0a05c0aed4908bfadeb7fcaf82b8e8f23f0653d3ecbe8ef0f3f | https://mega.nz/folder/NnQjiLAS#1qxjdgKR3eBtM4SEgV789Q
 and64 | 1.6.27.2 | HTKScopeQT-1.6.27.2-vc100-64bit-release.apk | 45079482 | 67cc95ceee7100bc41aaa034f45da6366ae8bf357ebf4983f3986095a3e08ee4 | https://mega.nz/folder/NnQjiLAS#1qxjdgKR3eBtM4SEgV789Q
+

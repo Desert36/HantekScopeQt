@@ -18,4 +18,4 @@
 win64 | 1.6.27.3 | HantekScopeQt-Setup-1.6.27.3.exe | 66763776 | 26d71c15e1a4d2d4dac49d315a0902d8230d8241d30ead285da4f6c0cc2a5830 | https://mega.nz/folder/UzAEjBZK#-AKOnb2aQU-tbdzLjCBhBw
 linux | 1.6.27.2 | hantek-scope-qt_1.6.27.2_amd64.deb | 20605278 | 3bdf46f0d07b8a51ad5a752d56df5426b824be7d50d101601a3971f700efefcd | https://mega.nz/folder/9nJzhKKT#ou6xYXwWYq6L9At9AQUGIw
 and32 | 1.6.27.2 | HTKScopeQT-1.6.27.2-vc100-32bit-release.apk | 35265522 | 9fb48e6969abf0a05c0aed4908bfadeb7fcaf82b8e8f23f0653d3ecbe8ef0f3f | https://mega.nz/folder/NnQjiLAS#1qxjdgKR3eBtM4SEgV789Q
-and64 | 1.6.27.4 | HTKScopeQT-1.6.27.4-vc100-64bit-release.apk | 45079482 | 67cc95ceee7100bc41aaa034f45da6366ae8bf357ebf4983f3986095a3e08ee4 | https://mega.nz/folder/NnQjiLAS#1qxjdgKR3eBtM4SEgV789Q
+and64 | 1.6.27.2 | HTKScopeQT-1.6.27.2-vc100-64bit-release.apk | 45079482 | 67cc95ceee7100bc41aaa034f45da6366ae8bf357ebf4983f3986095a3e08ee4 | https://mega.nz/folder/NnQjiLAS#1qxjdgKR3eBtM4SEgV789Q

@@ -10,12 +10,32 @@
 # Generate every row from the artifact itself - never hand-type the size or hash:
 #   powershell -ExecutionPolicy Bypass -File buildlogs\update_manifest.ps1 -Files "<artifact>"
 #
-# The win64 row is the released 1.6.27.3 setup, cut 2026-12-06: its name, size
-# and hash are measured from that file, so there is nothing left to correct when
-# it is uploaded. The Linux folder holds both packages of the same build (.deb
-# and .rpm) and one row points at that folder, so the user takes the format his
-# distro wants; Linux stays at 1.6.27.2 because no later Linux package exists.
-win64 | 1.6.27.3 | HantekScopeQt-Setup-1.6.27.3.exe | 66763776 | 26d71c15e1a4d2d4dac49d315a0902d8230d8241d30ead285da4f6c0cc2a5830 | https://mega.nz/folder/UzAEjBZK#-AKOnb2aQU-tbdzLjCBhBw
+# NEW HERE - the 1.6.27.4 win64 row, added 2026-12-09:
+#   win64 | 1.6.27.4 | HantekScopeQt-Setup-1.6.27.4.exe | 67147502 | 0d962910...
+# Measured from installer\output\HantekScopeQt-Setup-1.6.27.4.exe (67,147,502 B,
+# SHA-256 0d962910ddcdf5d6a98bead8f94060aeeb235329c6301518a59f1b6962fde7ec).
+# Two win64 rows are fine: the app keeps the highest version under the tag, so
+# the 1.6.27.3 row stays for anyone already on the released build.
+#
+# RELEASED 2026-12-09 (owner's decision) - the CHANGELOG now carries 1.6.27.4 as
+# the current stable. NOT PUBLISHED YET: the setup file is not on MEGA and the
+# live manifest still answers 1.6.27.3. UPLOAD FIRST, THEN PASTE: a row whose
+# file is absent leaves the download page empty for Windows and the app would
+# tell every 1.6.27.3 user that 1.6.27.4 is available. Publishing is an owner
+# action (no local clone of the website repo and no GitHub credential on this
+# machine).
+#
+# The win64 1.6.27.3 row is the released setup, cut 2026-12-06: its name, size
+# and hash are measured from that file. The Linux folder holds both packages of
+# the same build (.deb and .rpm) and one row points at that folder, so the user
+# takes the format his distro wants; Linux stays at 1.6.27.2 because no later
+# Linux package exists.
+#
+# The two Android rows name vc104 (2026-12-06), already live: vc104 supersedes
+# vc103 before anything was published, with the Android-12 permission-gate fix
+# the owner's tablet proved. 36437126 / a25b029a..  and  45943882 / 714b7717..
+# (aapt: versionCode 104, versionName 1.6.27.3).
+win64 | 1.6.27.4 | HantekScopeQt-Setup-1.6.27.4.exe | 67147502 | 0d962910ddcdf5d6a98bead8f94060aeeb235329c6301518a59f1b6962fde7ec | https://mega.nz/folder/UzAEjBZK#-AKOnb2aQU-tbdzLjCBhBw
 linux | 1.6.27.2 | hantek-scope-qt_1.6.27.2_amd64.deb | 20605278 | 3bdf46f0d07b8a51ad5a752d56df5426b824be7d50d101601a3971f700efefcd | https://mega.nz/folder/9nJzhKKT#ou6xYXwWYq6L9At9AQUGIw
 and32 | 1.6.27.3 | HTKScopeQT-1.6.27.3-vc104-32bit.apk | 36437126 | a25b029a436065006860a83cd1bda8682cecb9791f7dd768313f772bdcf5c3f2 | https://mega.nz/folder/NnQjiLAS#1qxjdgKR3eBtM4SEgV789Q
 and64 | 1.6.27.3 | HTKScopeQT-1.6.27.3-vc104-64bit.apk | 45943882 | 714b7717a93df0c00a25ef6c0a247aec644feb1462466332b757f43b5cbec8ba | https://mega.nz/folder/NnQjiLAS#1qxjdgKR3eBtM4SEgV789Q

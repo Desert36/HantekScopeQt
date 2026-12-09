@@ -35,7 +35,7 @@
 # vc103 before anything was published, with the Android-12 permission-gate fix
 # the owner's tablet proved. 36437126 / a25b029a..  and  45943882 / 714b7717..
 # (aapt: versionCode 104, versionName 1.6.27.3).
-win64 | 1.6.27.4 | HantekScopeQt-Setup-1.6.27.4.exe | 67147502 | 0d962910ddcdf5d6a98bead8f94060aeeb235329c6301518a59f1b6962fde7ec | https://mega.nz/folder/UzAEjBZK#-AKOnb2aQU-tbdzLjCBhBw
+win64 | 1.6.27.4 | HantekScopeQt-Setup-1.6.27.4.exe | 67190249 | 8ca91c855d82c5cdba112c15ed0f89d5f1fb9852f5967fa456133435c384b982 | https://mega.nz/folder/UzAEjBZK#-AKOnb2aQU-tbdzLjCBhBw
 linux | 1.6.27.2 | hantek-scope-qt_1.6.27.2_amd64.deb | 20605278 | 3bdf46f0d07b8a51ad5a752d56df5426b824be7d50d101601a3971f700efefcd | https://mega.nz/folder/9nJzhKKT#ou6xYXwWYq6L9At9AQUGIw
 and32 | 1.6.27.3 | HTKScopeQT-1.6.27.3-vc104-32bit.apk | 36437126 | a25b029a436065006860a83cd1bda8682cecb9791f7dd768313f772bdcf5c3f2 | https://mega.nz/folder/NnQjiLAS#1qxjdgKR3eBtM4SEgV789Q
 and64 | 1.6.27.3 | HTKScopeQT-1.6.27.3-vc104-64bit.apk | 45943882 | 714b7717a93df0c00a25ef6c0a247aec644feb1462466332b757f43b5cbec8ba | https://mega.nz/folder/NnQjiLAS#1qxjdgKR3eBtM4SEgV789Q

@@ -4,11 +4,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Automotive Diagnosis Software - Car &amp; Vehicle Diagnostics, Misfire &amp; CAN Bus</title>
+<title>Automotive Diagnosis Software - Car Diagnostics, Misfire &amp; Battery Tests</title>
 
-<meta name="description" content="Automotive diagnosis software for car and vehicle diagnostics. HantekScopeQt provides auto diagnose tests, misfire diagnosis, ignition waveform analysis, relative compression testing, injector analysis and CAN bus decoding. Works with Hantek, PicoScope, Autel, HScope and ATS waveforms on Windows, Linux and Android.">
+<meta name="description" content="Automotive diagnosis software for car and vehicle diagnostics: misfire and ignition waveform analysis, in-cylinder compression testing, battery, starting and charging tests with Launch BST360 support, and CAN bus decoding. Works with Hantek, PicoScope, Autel, HScope and ATS waveforms on Windows, Linux and Android.">
 
-<meta name="keywords" content="automotive diagnosis software, auto diagnose, auto diagnose software, car diagnosis, car diagnostic software, vehicle diagnostics, vehicle diagnostic software, automotive diagnostic oscilloscope, misfire diagnosis oscilloscope, ignition waveform analysis, relative compression test, injector waveform, can bus decoder software, can fd decoder, hantek diagnostics, picoscope diagnostics, autel alternative, ats waveforms, hscope alternative, automotive oscilloscope software">
+<meta name="keywords" content="automotive diagnosis software, auto diagnose, auto diagnose software, car diagnosis, car diagnostic software, vehicle diagnostics, vehicle diagnostic software, automotive diagnostic oscilloscope, misfire diagnosis oscilloscope, ignition waveform analysis, relative compression test, compression test oscilloscope, in-cylinder pressure test, oscilloscope battery tester, battery test with oscilloscope, launch bst360, charging system test, starting system test, multimeter software, injector waveform, can bus decoder software, can fd decoder, hantek diagnostics, picoscope diagnostics, autel alternative, ats waveforms, hscope alternative, automotive oscilloscope software">
 
 <link rel="canonical" href="https://desert36.github.io/HantekScopeQt/automotive-diagnostics.html">
 
@@ -20,7 +20,10 @@
     {"@type":"Question","name":"What is the best automotive diagnosis software?","acceptedAnswer":{"@type":"Answer","text":"For oscilloscope-based diagnostics, HantekScopeQt is an affordable, high-performance option with 185+ guided automotive tests, crank and cam correlation and protocol decoding on Windows, Linux and Android."}},
     {"@type":"Question","name":"Can an oscilloscope diagnose an engine misfire?","acceptedAnswer":{"@type":"Answer","text":"Yes. An oscilloscope is one of the most reliable ways to diagnose misfires. HantekScopeQt provides ignition waveform analysis, relative compression testing and injector analysis to pinpoint the cause."}},
     {"@type":"Question","name":"Does HantekScopeQt decode CAN bus signals?","acceptedAnswer":{"@type":"Answer","text":"Yes. HantekScopeQt decodes CAN, CAN FD, J1939, LIN, SENT, PSI5, I2C, I2S, 1-Wire and 10BASE-T1S signals."}},
-    {"@type":"Question","name":"Can I run vehicle diagnostics on imported waveforms?","acceptedAnswer":{"@type":"Answer","text":"Yes. Hantek, PicoScope, Autel, HScope and ATS waveforms all open in HantekScopeQt, so you can run the same automotive diagnosis and crank and cam tests on a capture someone sent you."}}
+    {"@type":"Question","name":"Can I run vehicle diagnostics on imported waveforms?","acceptedAnswer":{"@type":"Answer","text":"Yes. Hantek, PicoScope, Autel, HScope and ATS waveforms all open in HantekScopeQt, so you can run the same automotive diagnosis and crank and cam tests on a capture someone sent you."}},
+    {"@type":"Question","name":"Can an oscilloscope test a car battery?","acceptedAnswer":{"@type":"Answer","text":"Yes. HantekScopeQt runs battery health, starting and charging tests from the scope trace: resting voltage and state of charge, cranking time, voltage drop and peak crank current, regulation voltage and AC ripple. It can also read a Launch BST360 Bluetooth battery tester directly."}},
+    {"@type":"Question","name":"Does HantekScopeQt work with a Launch BST360?","acceptedAnswer":{"@type":"Answer","text":"Yes. The Launch BST360 Bluetooth battery tester is supported through a bundled Bluetooth bridge. Its measured CCA, internal resistance and state of health feed the same battery report as the oscilloscope tests, and JIS, CCA, DIN, EN, IEC, SAE, BCI and Ah rating systems are selectable."}},
+    {"@type":"Question","name":"What is an in-cylinder compression test?","acceptedAnswer":{"@type":"Answer","text":"A pressure transducer in the spark-plug hole records one cylinder's pressure while the engine cranks. HantekScopeQt shows peak PSI, the expected pressure calculated from compression ratio, elevation and temperature, the exhaust plateau and a GOOD, LOW, WEAK or REFERENCE verdict per cylinder."}}
   ]
 }
 </script>
@@ -39,12 +42,27 @@ ul,ol{line-height:1.8em;}
 footer{text-align:center;padding:25px;color:#9ca3af;}
 a{color:#60a5fa;}a:hover{color:#93c5fd;}
 </style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"@type":"ListItem","position":1,"name":"Home","item":"https://desert36.github.io/HantekScopeQt/"},
+    {"@type":"ListItem","position":2,"name":"Automotive Diagnostics","item":"https://desert36.github.io/HantekScopeQt/automotive-diagnostics.html"}
+  ]
+}
+</script>
 </head>
 <body>
+<nav aria-label="Breadcrumb" style="max-width:1000px;margin:0 auto;padding:16px 20px 0;font-size:0.9em;color:#94a3b8;">
+<a href="index.html" style="color:#60a5fa;text-decoration:none;">Home</a> &rsaquo; <span aria-current="page">Automotive Diagnostics</span>
+</nav>
+
 
 <header>
 <h1>Automotive Diagnosis Software</h1>
-<p class="subtitle">Car &amp; Vehicle Diagnostics, Misfire &amp; CAN Bus - HantekScopeQt</p>
+<p class="subtitle">Car &amp; Vehicle Diagnostics, Misfire, Battery &amp; Compression Tests - HantekScopeQt</p>
 <p class="brands">Hantek &bull; PicoScope &bull; Autel MaxiScope &bull; HScope &bull; ATS waveforms &bull; cars &bull; vans &bull; trucks &bull; motorcycles</p>
 <a class="btn" href="https://mega.nz/folder/tygggJRR#1msSwtngPFoVY7otVh7SUQ" target="_blank">Download Now</a>
 <a class="btn" href="index.html">Back to Home</a>
@@ -63,11 +81,13 @@ a{color:#60a5fa;}a:hover{color:#93c5fd;}
 <li>185+ guided automotive diagnostics</li>
 <li>Misfire diagnosis with ignition waveform analysis</li>
 <li>Relative compression testing (current clamp)</li>
+<li>In-cylinder compression test with a pressure transducer</li>
 <li>Injector analysis (current and voltage waveforms)</li>
 <li>Ignition analysis (primary and secondary)</li>
-<li>Charging and starting system analysis</li>
+<li>Battery health, starting and charging system tests</li>
+<li>Launch BST360 Bluetooth battery tester support</li>
+<li>Built-in multimeter with MIN/MAX/RMS logger</li>
 <li>Crankshaft &amp; camshaft correlation</li>
-<li>Pressure transducer support</li>
 <li>Intermittent fault recording (unlimited streaming)</li>
 </ul>
 </div>
@@ -119,6 +139,42 @@ a{color:#60a5fa;}a:hover{color:#93c5fd;}
 <li>Use crank &amp; cam correlation for timing faults</li>
 <li>Export or share the capture for reporting</li>
 </ol>
+<p>On the misfire page every cylinder gets a verdict: GOOD, MISS, SUSPECT or NO DATA, naming the part at fault. Only a cylinder with its own coil or injector probe is graded, so the test never claims a result for a cylinder nothing was connected to. A coil or injector is judged on ramp shape rather than on event counting, which is why a flat-topped coil ramp is reported as a bad coil even when the crank velocity looks healthy.</p>
+<p>Engine speed is read from the most reliable source available: the crank reluctor, cylinder-pressure peaks, the cam signal, or the ignition and injection firing interval. Waste spark is handled, where one coil fires two cylinders and the event rate doubles.</p>
+</div>
+
+<div class="card">
+<h2>Battery, Starting &amp; Charging Tests</h2>
+<p>An oscilloscope sees what a battery tester only summarises. HantekScopeQt turns that into three guided tests and a printable report.</p>
+<ul>
+<li><strong>Battery health</strong> - CH A across the terminals with the engine and ignition off. The resting voltage gives the state of charge, with a verdict of healthy, recharge or replace (below 11.0 V at rest).</li>
+<li><strong>Starting system</strong> - add a current clamp on the battery earth cable or the starter cable, then crank. The test reports cranking time, minimum voltage, voltage drop, peak crank current, starter-motor resistance and a CCA / state-of-health estimate.</li>
+<li><strong>Charging system</strong> - engine at about 2500 rpm. It reads regulation voltage at idle and under load, AC ripple and its frequency, and charging current, then flags low charging voltage, bad ripple or overcharging.</li>
+</ul>
+<p>The <strong>Launch BST360</strong> Bluetooth battery tester can be selected as the source instead of the scope trace. Its own measured CCA, internal resistance and state of health then feed the same report, and the nameplate rating can be entered as CCA, DIN, EN, IEC, SAE, BCI, Ah or JIS. Results print, save to PDF, or stay on the machine as a saved test with its stored trace.</p>
+</div>
+
+<div class="card">
+<h2>In-Cylinder Compression Test</h2>
+<p>Relative compression from crank velocity is a fast screen. A pressure transducer in the spark-plug hole is the real measurement, and HantekScopeQt records one cylinder at a time and compares every cylinder captured in the session.</p>
+<ul>
+<li><strong>Peak PSI</strong> - the highest pressure reached while cranking, read from the trace.</li>
+<li><strong>Expected PSI</strong> - calculated from compression ratio, elevation and engine temperature.</li>
+<li><strong>Exhaust plateau</strong> - the pressure held during the exhaust stroke; a raised plateau points at a restricted exhaust.</li>
+<li><strong>Verdict</strong> - GOOD, LOW, WEAK or REFERENCE, per cylinder and per bank.</li>
+</ul>
+<p>Read the shape as well as the number: a healthy trace rises to its peak at top dead centre, falls, holds a lower plateau through the exhaust stroke and dips to a trough before the next peak.</p>
+</div>
+
+<div class="card">
+<h2>Built-in Multimeter</h2>
+<p>The same measurement engine that feeds the scope also drives a multimeter page, so a quick voltage or current check does not need a second instrument.</p>
+<ul>
+<li>Large display with DC, RMS, MIN and MAX functions, plus Hold, Relative and Zero.</li>
+<li>Statistics for MIN, MAX, peak-to-peak, RMS, AC RMS, crest factor, frequency and duty.</li>
+<li>A logger with a trend chart that exports the points to CSV.</li>
+<li>Resistance, continuity and diode modes using a 1 kΩ series resistor and a known source voltage — the scope measures voltage, so the software does the arithmetic and reports CHECK WIRING instead of inventing a value when nothing is connected.</li>
+</ul>
 </div>
 
 <div class="card">
@@ -131,6 +187,12 @@ a{color:#60a5fa;}a:hover{color:#93c5fd;}
 <p>Yes. HantekScopeQt decodes CAN, CAN FD, J1939, LIN, SENT, PSI5, I²C, I²S, 1-Wire and 10BASE-T1S signals.</p>
 <h3>Can I run vehicle diagnostics on imported waveforms?</h3>
 <p>Yes. Hantek, PicoScope, Autel, HScope and ATS waveforms all open in HantekScopeQt, so you can run the same automotive diagnosis and crank &amp; cam tests on a capture someone sent you.</p>
+<h3>Can an oscilloscope test a car battery?</h3>
+<p>Yes. HantekScopeQt runs battery health, starting and charging tests from the scope trace: resting voltage and state of charge, cranking time, voltage drop and peak crank current, regulation voltage and AC ripple. It can also read a Launch BST360 Bluetooth battery tester directly.</p>
+<h3>Does HantekScopeQt work with a Launch BST360?</h3>
+<p>Yes. The Launch BST360 Bluetooth battery tester is supported through a bundled Bluetooth bridge. Its measured CCA, internal resistance and state of health feed the same battery report as the oscilloscope tests, and JIS, CCA, DIN, EN, IEC, SAE, BCI and Ah rating systems are selectable.</p>
+<h3>What is an in-cylinder compression test?</h3>
+<p>A pressure transducer in the spark-plug hole records one cylinder's pressure while the engine cranks. HantekScopeQt shows peak PSI, the expected pressure calculated from compression ratio, elevation and temperature, the exhaust plateau and a GOOD, LOW, WEAK or REFERENCE verdict per cylinder.</p>
 </div>
 
 <div class="card">
@@ -145,7 +207,7 @@ a{color:#60a5fa;}a:hover{color:#93c5fd;}
 
 </section>
 
-<footer>© 2026 HantekScopeQt &bull; Automotive Diagnosis Software &bull; Car &amp; Vehicle Diagnostics &bull; Hantek, PicoScope, Autel, HScope &amp; ATS Waveforms<nav style="margin-bottom:18px;line-height:2em;font-size:0.95em;">
+<footer>© 2026 HantekScopeQt &bull; Automotive Diagnosis Software &bull; Car &amp; Vehicle Diagnostics &bull; Battery, Starting &amp; Charging Tests &bull; Hantek, PicoScope, Autel, HScope &amp; ATS Waveforms<nav style="margin-bottom:18px;line-height:2em;font-size:0.95em;">
 <a href="index.html">Oscilloscope Software</a> &bull;
 <a href="hantek-software.html">Hantek Software</a> &bull;
 <a href="picoscope-alternative.html">Picoscope Alternative</a> &bull;

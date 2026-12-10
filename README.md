@@ -76,9 +76,9 @@ If you are looking for the **best scope software** or need to **import waveforms
 
 ## Supported Hardware
 
-**Hantek:** 1008, 6022, 6052, 6074, 6082, 6102, 6212, 2090, 2150, 2250, 5200, 5200A series  
+**Hantek:** 1008, 6022, 6052, 6082, 6102, 6212, 2090, 2150, 2250, 5200, 5200A series  
 **PicoScope:** 2000, 3000, 4000, 5000 series  
-**Autel:** MP408, MP608  
+**Autel:** MP408  
 **AutoScope:** USB AutoScope (Experimental)  
 **SCPI:** Rigol, Siglent, Keysight/Agilent, Tektronix, Owon, Batronix (Experimental)
 

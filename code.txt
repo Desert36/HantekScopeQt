@@ -36,6 +36,6 @@
 # the owner's tablet proved. 36437126 / a25b029a..  and  45943882 / 714b7717..
 # (aapt: versionCode 104, versionName 1.6.27.3).
 win64 | 1.6.27.5 | HantekScopeQt-Setup-1.6.27.5.exe | 67633972 | f587eb77065292b068987f1468db600630a627057f44d1cde299db5c355e10aa | https://mega.nz/folder/UzAEjBZK#-AKOnb2aQU-tbdzLjCBhBw
-linux | 1.6.27.4 | hantek-scope-qt_1.6.27.4_amd64.deb | 21768618 | e6ebe64112fff28d88c0482a2be1ac9e8a42809e5dbfd702fe6dd4bca718b2b3 | https://mega.nz/folder/9nJzhKKT#ou6xYXwWYq6L9At9AQUGIw
+linux | 1.6.27.5 | hantek-scope-qt_1.6.27.5_amd64.deb | 23489084 | cb9d9abe590e5e7d6e5a770df569dfad6dfcbfa2e6f6a3ebb55fad3a91290f61 | https://mega.nz/folder/9nJzhKKT#ou6xYXwWYq6L9At9AQUGIw
 and32 | 1.6.27.5 | HTKScopeQT-1.6.27.5-vc107-32bit.apk | 40033526 | 04a310e5e1b3102dc642e8d0c9b57a4bbab8d1372fbdfac4a89a65dda48bf7ec | https://mega.nz/folder/NnQjiLAS#1qxjdgKR3eBtM4SEgV789Q
 and64 | 1.6.27.5 | HTKScopeQT-1.6.27.5-vc107-64bit.apk | 49585338 | 686693176daf48cbc6659a0cdfc68ebb4e78b998d2c4b2f8811464f935b505ab | https://mega.nz/folder/NnQjiLAS#1qxjdgKR3eBtM4SEgV789Q

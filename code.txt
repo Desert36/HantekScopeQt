@@ -37,5 +37,5 @@
 # (aapt: versionCode 104, versionName 1.6.27.3).
 win64 | 1.6.28.1 | HantekScopeQt-Setup-1.6.28.1.exe | 70520527 | 8f91db36ed1a58508244a75dc0cf732d0783e21049e4570a9b94fbd9af66325f | https://mega.nz/folder/UzAEjBZK#-AKOnb2aQU-tbdzLjCBhBw
 linux | 1.6.27.5 | hantek-scope-qt_1.6.27.5_amd64.deb | 23489084 | cb9d9abe590e5e7d6e5a770df569dfad6dfcbfa2e6f6a3ebb55fad3a91290f61 | https://mega.nz/folder/9nJzhKKT#ou6xYXwWYq6L9At9AQUGIw
-and32 | 1.6.28 | HTKScopeQT-1.6.28-vc108-32bit.apk | 47901942 | 4eb562950a84fc43d04eab45f68fec293cbc7ff10fd819a42a6c93588745ac33 | https://mega.nz/folder/NnQjiLAS#1qxjdgKR3eBtM4SEgV789Q
-and64 | 1.6.28 | HTKScopeQT-1.6.28-vc108-64bit.apk | 57687226 | 129d98593ddc08b86decdf43bef4b89692329e87ecdb452af91f33ab762617e4 | https://mega.nz/folder/NnQjiLAS#1qxjdgKR3eBtM4SEgV789Q
+and32 | 1.6.28.1 | HTKScopeQT-1.6.28.1-vc111-32bit.apk | 47889654 | 6dc087960e36331cf08d271e90522d217893fbc0f8c871b840d11bc612f5ec86 | https://mega.nz/folder/NnQjiLAS#1qxjdgKR3eBtM4SEgV789Q
+and64 | 1.6.28.1 | HTKScopeQT-1.6.28.1-vc111-64bit.apk | 57752762 | b1ef244850b4952dc9f152da4c22fcf17e978b043983c602668b139d103fec4d | https://mega.nz/folder/NnQjiLAS#1qxjdgKR3eBtM4SEgV789Q
